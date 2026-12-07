@@ -13,7 +13,7 @@ tags: #configuartion #mobileDevice #versioncontrolsystem
 
 # Sections
 1. Software
-2. How to decide on a which mobile application to use to virtualize a Linux Shell
+2. Configuration and Setup on Apple Device(s)
 3. Create Repository for Documentation Needs
 4. Initial Download of Repository on Device
 5. Conclusion
@@ -33,22 +33,6 @@ The strategy to adopt for the future is data rights protection.  Let's keep thos
 
 This section will go over the details of the software used, how it was chosen, and then a rubric on how to pick a future application if any software becomes obsolete or a data privacy policy is updated to not meet our requirements for ownership. 
 
-## How to choose a note taking application.
-
-Any IDE editor can do. However, the choice can impactful especially as the author of the data is choosing the trust layer. 
-
-Text editors like Obsidian, Word, and Google Docs are capable of hosting your files in the cloud. However this comes at a cost for the premium service to handle the troubleshooting of peer-to-peer file sharing. 
-
-Application choice is important especially if your main priority is trusting that your data is truly yours.
-Trusting that grandma's empanada recipe does not end up on another cooking website without your consent.
-
-All in all, research the companies mission statement and active law suits is a great start. I recommend *Obsidian* for the following reasons:
-- Free software used to create documents
-- Community plugins to make any *vault* personal
-- Availability on all major platforms including mobile, Windows, Linux, and macOS. 
-- Folder directory structure that is common and easy for people to navigate. 
-- Tagging system is searchable 
-- Templates used for creating budgets, nutrition  tracking, daily list, etc. 
 ## 1a. Text Editor, Note Creation, Obsidian
 
  A personal knowledge base note taking application that operates on a word processing language known as Markdown.   
@@ -62,37 +46,14 @@ Free software for both personal and commercial use
 - Multiple *vaults* can be owned by a single author.
 - Ability to utilize embedded links to either internal or external sources
 - Graphing tool that is an enable digital form of the [Zettlekasten](https://en.wikipedia.org/wiki/Zettelkasten) method. This provides users with a graphical representation of the file structure's linked documents
-# 2. How to decide on a which mobile application to use to virtualize a Linux Shell
+## 2a. Linux Shell, iSH Shell
 
-This section will go over the details of the application chosen that virualizes a Linux shell and rubric for how to pick a future application if the command line tool becomes obsolete or data privacy policy change. 
+A Linux shell is a virtualized Linux environment and can include access to the command-line-interface. 
 
-## How to decide on a application (Linux Shell) 
-1. Ease of use and download.
-	1. Apple devices have several protections in place to discourage developer tools unlike android devices. There are bypasses which open up common users to vulnerabilities. Therefore, we want to open a crack in the window not break the whole wall. The window being the file system in a virtual linux environment. 
-		1. At this time I do not see a need of jail breaking, modding, or enabling dev tools on the devices as a necessity. 
-2. Linux shell
-	1. Any virtual Linux shell application will do.  Preferably an active open source project so a bug is discovered an issue ticket can be opened up and be fixed by a contributor. 
-	2. Paid vs Unpaid
-		1. These paid services do come with a connivence. However the purpose of this repo is make taking simple notes accessible and easy for others without asking for a $35 license fee(s) for a couple of scripts.  
-	
-Other weights may be discovered as documentation is written and defined. Command line interface applications are not the only the way to complete this process as paid applications that script these actions do exist. The price to pay for those when the user could simply pay for Obsidian Publish (official premium obsidian service) is worth the hassle as the troubleshooting is closer to the application home state.  Purpose of this repo is to enable taking notes accessible and easy for others without asking for a $35 license fee(s) for a couple of scripts.
+Information that was used to determine the details of this section section is maintained in the [*Application Selection*](Maintainance%20Decisions/Application%20Selection/Linux%20Shell.md) directory. This information provides information for how to pick a future application if recommendation of command line tool becomes obsolete. 
 
-Back in the day it used to be a pen and paper. It is simpler than companies make it out to be
-
-***Application Checklist for a Linux Shell***
-- [ ] Easily to download on the mobile device
-- [ ] Linux shell used to execute commands on the operating system (mobile device)
-- [ ] Active open source community 
-- [ ] 
-
-For apple devices:
-	 **Recommendation: [iSH](https://ish.app/).****
-	Github: https://github.com/ish-app/ish
-For android devices: 
-	**Recommendation**: https://www.zdnet.com/article/how-to-use-the-new-linux-terminal-on-android/
-	If Linux terminal is enabled on android device then iSH is **not** needed for setup. 
-	
-## 2a. Configuration and Setup on Apple Device(s)
+ 	
+# 2. Configuration and Setup on Apple Device(s)
 
 #### Launch App Store
 - Download [iSH Shell](https://apps.apple.com/us/app/ish-shell/id1436902243)
@@ -188,7 +149,7 @@ ssh-ed25519 AAAAAAAAAAAAAAAAAAAAAAAA12333 [YOUR_EMAIL]@[ADDRESS].com
 
 #### Create Access SSH Key for git Actvities
 **Either:**
-- Access [GitHub](https://github.com/) via *Safari* or additional browser on mobile device. 
+- Access [GitHub](https://github.com/) via browser on mobile device. 
 - Securely send public access token to an additional device via secure email protocol or local FTP server. 
 
 **The following steps go over the details of creating an access token:**
