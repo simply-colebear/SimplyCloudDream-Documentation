@@ -160,7 +160,7 @@ ssh-ed25519 AAAAAAAAAAAAAAAAAAAAAAAA12333 [YOUR_EMAIL]@[ADDRESS].com
 - **Click** the green "Add SSH key" button
 If successful the page will reload. User should see new confirmed key under the section header *Authentication keys*
 
-### 3. Create Repository for Documentation Needs
+# 3. Create Repository for Documentation Needs
 A repository can help organize your documents. Let's say the author is writing a research paper. It would be best to keep the research separate and organized away from a grocery list you have been updating throughout the week. It is good practice. 
 
 From logged in GitHub home page. On the right side of the screen
@@ -172,7 +172,7 @@ Once selections and name decided. **Click** green Create repository button
 
 User will be redirected to repository home page. 
 
-### 4. Initial Download of Repository on Device
+# 4. Initial Download of Repository on Device
 The same steps will be followed for all initial downloads of the repository on each additional device:
 **Click** green Code dropdown:
 	Under Clone section
@@ -197,7 +197,7 @@ Trust certificate should enable author to clone repository. User may need to ent
 After successful download. Message will appear "Resolving deltas: 100%, done."
 
 At this point. Fully close Obsidian by swiping up on it from multitasker. Relaunch Obsidian. Repository of research notes or recipes easily downloaded onto your device. 
-### 5. Conclusion
+# 5. Conclusion
 
 Congrats you have securely mapped a mounted folder on your mobile device to GitHub. Any files placed within the mounted "Phone-ObsidianVault/DocumentationExample" can be reviewed, added, removed before you push updates about your book, task board, or documentation. Any files that exist in "Phone-ObsidianVault" will persist and exist only locally. Therefore a choice can be made of when to publish or upload documents into GitHub repository. 
 
