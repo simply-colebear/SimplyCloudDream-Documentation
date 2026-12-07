@@ -9,8 +9,6 @@ version: 0.1
 tags: #configuartion #mobileDevice #versioncontrolsystem 
 
 ---
-
-
 # Sections
 1. Software
 2. Configuration and Setup on Apple Device(s)
