@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Configuration/Get Started.md",
+                "file": "Configuration/Configuration for Apple Device and PC usage.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Get Started"
+              "title": "Configuration for Apple Device and PC usage"
             }
           }
         ]
@@ -190,10 +190,10 @@
   },
   "active": "04fac9324ecf3777",
   "lastOpenFiles": [
+    "TODO/Reference Sheets.md",
     "Configuration/Configuration for Apple Device and PC usage.md",
     "Configuration/Get Started.md",
     "README.md",
-    "TODO/Reference Sheets.md",
     "Configuration/Notes on Configuration for git on Mobile Devices.md",
     "Maintainance Decisions/Application Selection/README.md",
     "Configuration for Apple Device and PC usage.md",

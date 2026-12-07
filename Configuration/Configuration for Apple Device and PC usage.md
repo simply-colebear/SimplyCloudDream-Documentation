@@ -19,18 +19,17 @@ tags: #configuartion #mobileDevice #versioncontrolsystem
 ---
 
 # Mission Statement
-Simply it is a dream for all individuals to have the knowledge and access to own their data on the cloud.  
 
+Simply it is a dream for all individuals to have the knowledge and access to own their data on the cloud.  
 # Overview
 
-The purpose of this document is to provide individuals access to knowledge that will enable their own personal devices access to standard internet protocols. This utilization enables a version control management system that empowers individuals the freedom to see view archive edit history on any document, set read and write permissions for multiple users, and simply write notes and documentation. 
+The purpose of this document is to provide individuals access to knowledge that will enable their own personal devices access to standard internet protocols. This utilization enables a version control management system that empowers individuals the freedom to view edit history on any document, set read and write permissions for multiple users, and simply write notes and documentation. 
 
-The strategy to adopt for the future is data rights protection.  Let's keep those recipes safe, or that short story that keep saying you are going to finish this spring. 
+The strategy helps consumer's increase their own data protection. Keeping those recipes safe, or that short story we all keep saying are going to finish next spring. 
 
 # 1. Software
 
-This section will go over the details of the software used, how it was chosen, and then a rubric on how to pick a future application if any software becomes obsolete or a data privacy policy is updated to not meet our requirements for ownership. 
-
+This section will provide a brief overview of software that was chosen. Direcitons on the information that was used to determine the details of this section is maintained in the [*Application Selection*](Maintainance%20Decisions/Application%20Selection/Linux%20Shell.md) directory.  
 ## 1a. Text Editor, Note Creation, Obsidian
 
  A personal knowledge base note taking application that operates on a word processing language known as Markdown.   
@@ -44,14 +43,13 @@ Free software for both personal and commercial use
 - Multiple *vaults* can be owned by a single author.
 - Ability to utilize embedded links to either internal or external sources
 - Graphing tool that is an enable digital form of the [Zettlekasten](https://en.wikipedia.org/wiki/Zettelkasten) method. This provides users with a graphical representation of the file structure's linked documents
-## 2a. Linux Shell, iSH Shell
+## 1b. Linux Shell, iSH Shell
 
-A Linux shell is a virtualized Linux environment and can include access to the command-line-interface. 
+A Linux shell is a virtualized Linux environment which usually includes access to the command-line-interface. 
 
 Information that was used to determine the details of this section section is maintained in the [*Application Selection*](Maintainance%20Decisions/Application%20Selection/Linux%20Shell.md) directory. This information provides information for how to pick a future application if recommendation of command line tool becomes obsolete. 
-
- 	
-# 2. Configuration and Setup on Apple Device(s)
+	
+# 2. Configuration & Setup for Apple Device(s)
 
 #### Launch App Store
 - Download [iSH Shell](https://apps.apple.com/us/app/ish-shell/id1436902243)
@@ -203,9 +201,7 @@ At this point. Fully close Obsidian by swiping up on it from multitasker. Relaun
 
 Congrats you have securely mapped a mounted folder on your mobile device to GitHub. Any files placed within the mounted "Phone-ObsidianVault/DocumentationExample" can be reviewed, added, removed before you push updates about your book, task board, or documentation. Any files that exist in "Phone-ObsidianVault" will persist and exist only locally. Therefore a choice can be made of when to publish or upload documents into GitHub repository. 
 
-Example file structure are [discussed and evaluated](https://markdowneditoronline.com/blog/obsidian-folder-structure) by the community. [[Reference Sheets]] can also be used by the community to help with FAQ. Feel free to suggest work or report bugs! 
+Example file structure are [discussed and evaluated](https://markdowneditoronline.com/blog/obsidian-folder-structure) by the community. [Reference Sheets](TODO/Reference%20Sheets.md) can also be used by the community to help with FAQ. Feel free to suggest work or report bugs! 
 
-Happy writing. At this point in time any new files, data, or additional user settings set in obsidian will be uploaded to Github. These are capable of being retrieved on any device that is also set up similarly following these steps. Files are also capable of being accessed via the browser directly on GitHub for download, for reading, and limited edit access. Therefore, your recipe book is with you wherever you go. Simply yours. 
-
-
+Happy writing. At this point in time any new files, data, or additional user settings set in obsidian will be uploaded to Github. These are capable of being retrieved on any device that is also set up similarly following these steps. Files are also capable of being accessed via the browser directly on GitHub for download, for reading, and limited edit access. Therefore, your recipe book is with you wherever you go. Simply yours.
 
