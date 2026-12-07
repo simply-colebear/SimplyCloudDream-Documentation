@@ -29,7 +29,7 @@ The strategy helps consumer's increase their own data protection. Keeping those 
 
 # 1. Software
 
-This section will provide a brief overview of software that was chosen. Direcitons on the information that was used to determine the details of this section is maintained in the [*Application Selection*](Maintainance%20Decisions/Application%20Selection/Linux%20Shell.md) directory.  
+This section will provide a brief overview of software that was chosen. Direcitons on the information that was used to determine the details of this section is maintained in the [*Application Selection*](../Maintenance%20Decisions/Application%20Selection/Linux%20Shell.md) directory.  
 ## 1a. Text Editor, Note Creation, Obsidian
 
  A personal knowledge base note taking application that operates on a word processing language known as Markdown.   
@@ -47,7 +47,7 @@ Free software for both personal and commercial use
 
 A Linux shell is a virtualized Linux environment which usually includes access to the command-line-interface. 
 
-Information that was used to determine the details of this section section is maintained in the [*Application Selection*](Maintainance%20Decisions/Application%20Selection/Linux%20Shell.md) directory. This information provides information for how to pick a future application if recommendation of command line tool becomes obsolete. 
+Information that was used to determine the details of this section section is maintained in the [*Application Selection*](../Maintenance%20Decisions/Application%20Selection/Linux%20Shell.md) directory. This information provides information for how to pick a future application if recommendation of command line tool becomes obsolete. 
 	
 # 2. Configuration & Setup for Apple Device(s)
 
@@ -201,7 +201,7 @@ At this point. Fully close Obsidian by swiping up on it from multitasker. Relaun
 
 Congrats you have securely mapped a mounted folder on your mobile device to GitHub. Any files placed within the mounted "Phone-ObsidianVault/DocumentationExample" can be reviewed, added, removed before you push updates about your book, task board, or documentation. Any files that exist in "Phone-ObsidianVault" will persist and exist only locally. Therefore a choice can be made of when to publish or upload documents into GitHub repository. 
 
-Example file structure are [discussed and evaluated](https://markdowneditoronline.com/blog/obsidian-folder-structure) by the community. [Reference Sheets](TODO/Reference%20Sheets.md) can also be used by the community to help with FAQ. Feel free to suggest work or report bugs! 
+Example file structure are [discussed and evaluated](https://markdowneditoronline.com/blog/obsidian-folder-structure) by the community. [RoadMap](../TODO/RoadMap.md) can also be used by the community to help with FAQ. Feel free to suggest work or report bugs! 
 
 Happy writing. At this point in time any new files, data, or additional user settings set in obsidian will be uploaded to Github. These are capable of being retrieved on any device that is also set up similarly following these steps. Files are also capable of being accessed via the browser directly on GitHub for download, for reading, and limited edit access. Therefore, your recipe book is with you wherever you go. Simply yours.
 

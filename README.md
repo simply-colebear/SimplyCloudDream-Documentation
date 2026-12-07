@@ -6,4 +6,9 @@ Simply provide individuals access to knowledge. Specifically simplify the enable
 # Table of Contents
 ## [Configuration](Configuration/Get%20Started.md)
 
-## [Application Selection](Maintainance%20Decisions/Application%20Selection/README.md)
+## [Application Selection](Maintenance%20Decisions/Application%20Selection/README.md)
+
+## [Templates](Templates/README.md)
+
+## [Road Map](TODO/RoadMap.md)
+
